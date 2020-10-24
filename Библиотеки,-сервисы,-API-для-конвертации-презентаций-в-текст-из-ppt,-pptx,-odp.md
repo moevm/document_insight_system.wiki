@@ -136,3 +136,4 @@
 
 3. https://docs.aspose.com/slides/java/converting-ppt-to-pptx-in-python/#:~:text=Python%20Code,to%20PPTX%20format%20save_format%20%3D%20self.
 4. https://www.stefaanlippens.net/opendocumentpython/
+5. https://stackoverflow.com/questions/40818692/get-the-title-of-slides-of-pptx-file-using-python
