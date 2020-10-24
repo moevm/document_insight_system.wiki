@@ -49,16 +49,7 @@
         print("Exception when calling ConvertDocumentApi->convert_document_pptx_to_txt: %s\n" % e)
 ## Из ppt в текст
 
-Конвертируем в pptx c помощью кода описанного ниже, чтобы использовать библиотеку и api описанные выше:
-
-    # Instantiate a Presentation object that represents a PPTX file
-    pres= self.Presentation
-    pres = pres(self.dataDir + "Presentation1.pptx")
-
-    # Saving the PPTX presentation to PPTX format
-    save_format = self.SaveFormat
-    pres.save(self.dataDir + "Aspose.pptx", save_format.Pptx)
-    print("Document has been converted, please check the output file.")
+Доступны все инструменты описанные выше. 
 
 ## Из odp в текст
 
