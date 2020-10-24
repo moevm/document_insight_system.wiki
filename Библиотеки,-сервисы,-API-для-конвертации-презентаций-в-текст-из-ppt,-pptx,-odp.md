@@ -82,7 +82,7 @@
     print("Document has been converted, please check the output file.")
 
 ## Из odp в текст
-## Из odpx в текст
+
 ## Ссылки на источники:
 
 1. https://cloudmersive.medium.com/how-to-convert-a-powerpoint-pptx-to-text-txt-in-python-e1edb86bbebe
