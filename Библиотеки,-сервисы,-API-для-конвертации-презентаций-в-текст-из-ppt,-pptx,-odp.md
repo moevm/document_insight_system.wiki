@@ -110,12 +110,12 @@
 На этом этапе анализируется весь поток XML, и структура сохраняется в treebuilder.root и доступна из нее. Например, в следующем коде мы определяем функцию showtree и вызываем ее для визуализации представления в виде дерева с отступом имен элементов и символьных данных:
 
     def showtree(node, prefix=""):
-        print prefix, node.name
+        print(prefix, node.name)
         for e in node:
             if isinstance(e, Element):
                 showtree(e, prefix + "  ")
             else:
-                print prefix + "  ", e
+                print(prefix + "  ", e)
 
     showtree(treebuilder.root)
 
