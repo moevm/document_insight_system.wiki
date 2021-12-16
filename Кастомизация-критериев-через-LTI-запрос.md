@@ -11,7 +11,7 @@ conclusion_actual=70
 conclusion_along=True
 slide_every_task=50
 ```
-* slides_number:(int, list) - количество основных слайдов
+* slides_number:(str, list, bool) - количество основных слайдов. 'bsc' - [10,12]; 'msc' - [13,15]; любой []
 * detect_additional:(bool) - slides_number по слайду "Запасные слайды"
 * slides_enum:(bool) - нумерация слайдов
 * goals_slide, probe_slide,conclusion_slide:(bool) - существование слайда "Задачи", "Аппробация", "Заключение"
