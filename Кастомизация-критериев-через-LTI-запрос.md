@@ -1,5 +1,6 @@
 Пример конфига [поле custom parameters]: http://e.moevm.info/mod/lti/view.php?id=1496
 ```slides_number=bsc
+slides_number=bsc
 detect_additional=True
 slides_enum=False
 slides_headers=True
