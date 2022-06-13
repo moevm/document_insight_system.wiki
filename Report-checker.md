@@ -8,6 +8,11 @@
 - Для первоначальной загрузки используется `python-docx`
 - В классе [DocxUploader](https://github.com/moevm/mse_auto_checking_slides_vaganov/blob/e7abcc27a25c5fefabefa5db8bd82b8c3792b959/app/main/reports/docx_uploader/docx_uploader.py#L9) составляются основные данные о файле, рисунки, таблицы, параграфы (= текст документа) 
 
+### Литература
+Для критериев проверки литературы необходимы
+- Поиск раздела литературы (без реализованных разделов - поиск ключевой фразы, то, что после нее считать списком) и составление списка источников
+- Проверка наличия ссылок на источники в тексте
+
 ### Разделы
 Для формирования разделов потребуется дополнительно анализировать результат парсинга DocxUploader.
 В качестве примера (не для использования) можно посмотреть класс [ChapterCreator](https://github.com/moevm/mse_auto_checking_slides_vaganov/blob/dev/app/main/reports/document/chapter/chapter_creator.py), имеющего существенные недостатки
