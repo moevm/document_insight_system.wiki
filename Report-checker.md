@@ -23,9 +23,12 @@ DocxUploader формирует информацию о рисунках/таб�
 
 ## Проверка обработанного файла
 - Базовый класс критерия - [BaseCheck](https://github.com/moevm/mse_auto_checking_slides_vaganov/blob/dev/app/main/checks/base_check.py)
+    - Критерий должен иметь результат True/False (в отдельных случаях можно предусмотреть дробный результат [0,1])
+    - В случае не удовлетворения фидбек по критерию должен содержать *подробную и понятную информацию об ошибках*, чтобы пользователю было ясно что и как необходимо исправлять.
 - Каждый критерий располагайте в отдельном файле в каталоге - [app/main/checks/report_checks](https://github.com/moevm/mse_auto_checking_slides_vaganov/tree/dev/app/main/checks/report_checks)
 - Запуск последовательности проверок - [check_report](https://github.com/moevm/mse_auto_checking_slides_vaganov/blob/e7abcc27a25c5fefabefa5db8bd82b8c3792b959/app/main/checker.py#L49)
     - На данный момент для простоты добавляйте реализованные проверки в `set_checks`, чтобы проверять документы по всем реализованным параметрам.
+    - Для каждой новой проверки добавьте соответствующий лейбл в [CRITERIA_LABELS ](https://github.com/moevm/mse_auto_checking_slides_vaganov/blob/e7abcc27a25c5fefabefa5db8bd82b8c3792b959/app/server.py#L176) для отображения на странице.
 
 ## Запуск
 - Используйте в качестве основы ветку `dev`, в неё же создавайте PR
